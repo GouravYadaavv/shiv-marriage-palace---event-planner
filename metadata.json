@@ -1,0 +1,6 @@
+{
+  "name": "Shiv Marriage Palace & Event Planner",
+  "description": "Premium venue, guest house, and all-in-one stress-free wedding and event planning in Deoghar (Williams Town).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

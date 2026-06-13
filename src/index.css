@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  
+  --color-gold-50: #fefdf5;
+  --color-gold-100: #fdfae7;
+  --color-gold-200: #fbf5c6;
+  --color-gold-300: #f7eb93;
+  --color-gold-400: #f3dc5d;
+  --color-gold-500: #e8c331;
+  --color-gold-600: #d4af37; /* Primary Gold */
+  --color-gold-700: #b28e28;
+  --color-gold-800: #8f6e20;
+  --color-gold-900: #74571c;
+  --color-gold-950: #44310d;
+
+  --color-crimson-50: #fef2f2;
+  --color-crimson-100: #fee2e2;
+  --color-crimson-200: #fecaca;
+  --color-crimson-300: #fca5a5;
+  --color-crimson-400: #f87171;
+  --color-crimson-500: #ef4444;
+  --color-crimson-600: #dc2626;
+  --color-crimson-700: #b91c1c; /* Crimson primary */
+  --color-crimson-800: #991b1b;
+  --color-crimson-900: #7f1d1d;
+  --color-crimson-950: #450a0a;
+
+  --color-royal-gold: #d4af37;
+  --color-royal-gold-hover: #c5a02e;
+  --color-royal-crimson: #a31d1d;
+  --color-royal-crimson-dark: #6e0000;
+  --color-royal-crimson-light: #e65c5c;
+}
+
+/* Custom visual utilities to reduce stress, beautiful scrollbar, decorative elements */
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: #fafaf9;
+  color: #292524;
+}
+
+::selection {
+  background-color: var(--color-crimson-100);
+  color: var(--color-crimson-900);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #fdfae7 0%, #f7eb93 50%, #d4af37 100%);
+}
+
+.crimson-gradient {
+  background: linear-gradient(135deg, #991b1b 0%, #7f1d1d 100%);
+}
+
+/* Custom animated background pattern */
+.wedding-pattern {
+  background-image: radial-gradient(rgba(212, 175, 55, 0.1) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
